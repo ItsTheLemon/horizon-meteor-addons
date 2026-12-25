@@ -1,0 +1,20 @@
+id = "meteor_addons"
+name = "Meteor Addons"
+version = "1.0.0"
+authors = ["Qazr1234, noramibu, OLEPOSSU and KassuK, AntiCope, zgoly, cqb13, 0xTas, maxsuperman (original)", "ItsTheLemon (Horizon port)"]
+license = "GPL-3.0"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+description = "35 modules from eight Meteor Client addons in one pack, as three more tabs in Meteor's menu: Mace, PvP and Utility. Unofficial Horizon port. Needs Meteor Client for Horizon."
+credits = "Original addons: Quzr Addon by Qazr1234, Nora Tweaks by noramibu, BlackOut by OLEPOSSU and KassuK, Meteor Rejects by AntiCope, Meteorist by zgoly, Numby Hack by cqb13, Stardust by 0xTas, Meteor Villager Roller by maxsuperman"
+homepage = "https://github.com/ItsTheLemon/horizon-meteor-addons"
+
+[dependencies]
+meteor_client = "^26.3.55-horizon.3"
+
+# A native mod: Rust in src/.
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
