@@ -15,6 +15,7 @@ This mod adds three tabs to the menu of [Meteor Client for Horizon](https://gith
 
 | Minecraft | Made for | Release | File | Needs Meteor Client |
 | --- | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [1.0.0-h1](https://github.com/ItsTheLemon/horizon-meteor-addons/releases/tag/v1.0.0-h1) | [meteor_addons-1.0.0-h1.hmod](https://github.com/ItsTheLemon/horizon-meteor-addons/releases/download/v1.0.0-h1/meteor_addons-1.0.0-h1.hmod) | [26.3.55-horizon.4](https://github.com/ItsTheLemon/horizon-meteor-client/releases/tag/v26.3.55-horizon.4) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [1.0.0](https://github.com/ItsTheLemon/horizon-meteor-addons/releases/tag/v1.0.0) | [meteor_addons-1.0.0.hmod](https://github.com/ItsTheLemon/horizon-meteor-addons/releases/download/v1.0.0/meteor_addons-1.0.0.hmod) | [26.3.55-horizon.3](https://github.com/ItsTheLemon/horizon-meteor-client/releases/tag/v26.3.55-horizon.3) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [1.0.0-26.3](https://github.com/ItsTheLemon/horizon-meteor-addons/releases/tag/v1.0.0-26.3) | [meteor_addons-1.0.0-26.3.hmod](https://github.com/ItsTheLemon/horizon-meteor-addons/releases/download/v1.0.0-26.3/meteor_addons-1.0.0-26.3.hmod) | [26.3.55-26.3-horizon.3](https://github.com/ItsTheLemon/horizon-meteor-client/releases/tag/v26.3.55-26.3-horizon.3) |
 
